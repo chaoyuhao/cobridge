@@ -1,0 +1,7 @@
+interface:
+  display_name: "CoBridge"
+  short_description: "Submit and monitor offline GPU jobs."
+  default_prompt: "Use $cobridge to submit, monitor, and inspect an offline GPU job through a shared filesystem bridge."
+
+policy:
+  allow_implicit_invocation: true
