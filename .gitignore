@@ -1,5 +1,6 @@
 Agent.md
 docs/
+.ssh/
 
 bridge/requests/*
 bridge/runs/*
